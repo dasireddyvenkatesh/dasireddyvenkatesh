@@ -1,9 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Static export for Azure Static Web Apps
+  output: "export",
+
+  // Disable Cache Components/PPR for static export
+  cacheComponents: false,
+
+  devIndicators: false,
+
+  // Required for static image export
+  images: {
+    unoptimized: true,
+  },
+
+  // Preserve the existing Turbopack CSS configuration
   turbopack: {
     rules: {
       "*.css": {
