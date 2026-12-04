@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "route": "/budget-planner/privacy-policy",
+      "rewrite": "/budget-planner/privacy-policy/index.html"
+    },
+    {
       "route": "/budget-planner",
       "rewrite": "/budget-planner/index.html"
     }
