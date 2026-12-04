@@ -6,7 +6,7 @@
     },
     {
       "route": "/budget-planner",
-      "rewrite": "/budget-planner/index.html"
+      "rewrite": "/budget-planner.html"
     }
   ]
 }
