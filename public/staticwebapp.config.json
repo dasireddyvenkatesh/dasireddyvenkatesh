@@ -2,7 +2,7 @@
   "routes": [
     {
       "route": "/budget-planner/privacy-policy",
-      "rewrite": "/budget-planner/privacy-policy/index.html"
+      "rewrite": "/budget-planner/privacy-policy.html"
     },
     {
       "route": "/budget-planner",
