@@ -1,0 +1,8 @@
+{
+  "routes": [
+    {
+      "route": "/budget-planner",
+      "rewrite": "/budget-planner/index.html"
+    }
+  ]
+}
