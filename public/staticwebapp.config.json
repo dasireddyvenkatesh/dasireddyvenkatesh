@@ -1,9 +1,0 @@
-{
-  "routes": [
-    {
-      "route": "/budget-planner",
-      "redirect": "https://play.google.com/store/apps/details?id=com.dasireddyvenkatesh.budgetplanner",
-      "statusCode": 302
-    }
-  ]
-}
